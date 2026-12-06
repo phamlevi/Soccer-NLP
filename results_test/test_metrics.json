@@ -1,0 +1,222 @@
+{
+  "config": {
+    "m": 5,
+    "tier2_logdocs": true,
+    "final_fit": "train_dev",
+    "split_rows": [
+      260,
+      320
+    ],
+    "random_state": 0,
+    "shrink_k": 0,
+    "nli_model": "cross-encoder/nli-distilroberta-base",
+    "nli_hypotheses": {
+      "H": "{home} will win this match.",
+      "D": "This match will end in a draw.",
+      "A": "{away} will win this match.",
+      "N": "This comment does not predict the result of the match."
+    },
+    "nli_max_tokens": 256,
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 0
+  },
+  "n_fit": 312,
+  "n_test": 49,
+  "test_dropped_below_m": 2,
+  "cleaning_log": {
+    "reddit_rows_raw": 97189,
+    "after_match_join": 97189,
+    "after_pre_kickoff_window": 97189,
+    "after_empty_removed": 96910,
+    "after_threads_bots": 96471,
+    "after_dedupe": 95812,
+    "source_group_counts": {
+      "home_club": 47073,
+      "away_club": 44869,
+      "soccer": 3870
+    },
+    "relevance_reason_counts": {
+      "comment_under_qualifying_post": 94042,
+      "away_team_mentioned_in_home_club": 896,
+      "home_team_mentioned_in_away_club": 757,
+      "both_teams_mentioned": 117
+    }
+  },
+  "baselines": {
+    "train_frequency_log_loss": 1.066347304958431,
+    "uniform_log_loss": 1.0986122886681098,
+    "majority_accuracy": 0.4897959183673469
+  },
+  "results": {
+    "Tier 1": {
+      "description": "statistics only",
+      "accuracy": 0.46938775510204084,
+      "macro_f1": 0.3737373737373737,
+      "log_loss": 0.9611116360683885,
+      "recall": {
+        "H": 0.75,
+        "D": 0.14285714285714285,
+        "A": 0.2727272727272727
+      },
+      "predicted_counts": {
+        "H": 30,
+        "A": 11,
+        "D": 8
+      },
+      "confusion_rows_actual_cols_pred": {
+        "A": {
+          "A": 3,
+          "D": 5,
+          "H": 3
+        },
+        "D": {
+          "A": 3,
+          "D": 2,
+          "H": 3
+        },
+        "H": {
+          "A": 5,
+          "D": 7,
+          "H": 18
+        }
+      }
+    },
+    "Tier 2": {
+      "description": "statistics + VADER",
+      "accuracy": 0.5510204081632653,
+      "macro_f1": 0.5048309178743962,
+      "log_loss": 1.0118288467530863,
+      "recall": {
+        "H": 0.7083333333333334,
+        "D": 0.2857142857142857,
+        "A": 0.5454545454545454
+      },
+      "predicted_counts": {
+        "H": 27,
+        "A": 13,
+        "D": 9
+      },
+      "confusion_rows_actual_cols_pred": {
+        "A": {
+          "A": 6,
+          "D": 3,
+          "H": 4
+        },
+        "D": {
+          "A": 2,
+          "D": 4,
+          "H": 3
+        },
+        "H": {
+          "A": 3,
+          "D": 7,
+          "H": 17
+        }
+      }
+    },
+    "Tier 3": {
+      "description": "statistics + DistilRoBERTa NLI",
+      "accuracy": 0.5102040816326531,
+      "macro_f1": 0.43458373729087424,
+      "log_loss": 0.9800566405558798,
+      "recall": {
+        "H": 0.75,
+        "D": 0.21428571428571427,
+        "A": 0.36363636363636365
+      },
+      "predicted_counts": {
+        "H": 29,
+        "A": 11,
+        "D": 9
+      },
+      "confusion_rows_actual_cols_pred": {
+        "A": {
+          "A": 4,
+          "D": 4,
+          "H": 3
+        },
+        "D": {
+          "A": 3,
+          "D": 3,
+          "H": 3
+        },
+        "H": {
+          "A": 4,
+          "D": 7,
+          "H": 18
+        }
+      }
+    },
+    "Tier 1 + count": {
+      "description": "statistics + comment count",
+      "accuracy": 0.4897959183673469,
+      "macro_f1": 0.4044168391994479,
+      "log_loss": 0.9829450887471491,
+      "recall": {
+        "H": 0.75,
+        "D": 0.21428571428571427,
+        "A": 0.2727272727272727
+      },
+      "predicted_counts": {
+        "H": 30,
+        "A": 10,
+        "D": 9
+      },
+      "confusion_rows_actual_cols_pred": {
+        "A": {
+          "A": 3,
+          "D": 4,
+          "H": 3
+        },
+        "D": {
+          "A": 3,
+          "D": 3,
+          "H": 3
+        },
+        "H": {
+          "A": 5,
+          "D": 7,
+          "H": 18
+        }
+      }
+    }
+  },
+  "paired_bootstrap_log_loss": {
+    "Tier 2 minus Tier 1": {
+      "mean_diff": 0.05071721068469775,
+      "ci95": [
+        0.004830278545203451,
+        0.09975899734875762
+      ]
+    },
+    "Tier 3 minus Tier 1": {
+      "mean_diff": 0.01894500448749134,
+      "ci95": [
+        -0.038065986665312204,
+        0.08080362551863934
+      ]
+    },
+    "Tier 3 minus Tier 2": {
+      "mean_diff": -0.03177220619720641,
+      "ci95": [
+        -0.0944984626104095,
+        0.03413351706013969
+      ]
+    },
+    "Tier 3 minus Tier 1 + count": {
+      "mean_diff": -0.002888448191269437,
+      "ci95": [
+        -0.05079061645534992,
+        0.050541082811359224
+      ]
+    }
+  },
+  "provenance": {
+    "reddit_comments_match_data.csv": "c3cea447fc0f5760bcc60e2c2e582e31030e6a0a8c35454ebdeb04dcc1e1ceec",
+    "reddit_comments.csv": "f8880209b13a89a3e2b5a8293ab70fbfd2d3de283ee64ac52fd8a0fc787c3010",
+    "baseline.py": "4bd81a0575deb8d8b03ae60927f213bfb2a6db730c4701002cd3504662a46606",
+    "tier2.py": "a8da894952de2effd0d0c5a313d54890096f4318ff9fa0d8da59d56bab7979f2",
+    "tier3.py": "6c1ad4fd8f21dd85ebf344414d8b088a8b8f57482f1c5b27bc3de8bc3df2ede7",
+    "run_test.py": "968170d11d623bf5da9cbb71baec1e2519ea3057162b1e3b877d5a0249e4322f"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "relevance_policy": "opponent_in_club_and_both_in_soccer",
+  "content_types": [
+    "posts",
+    "comments"
+  ],
+  "lookback_hours": 12,
+  "request_interval_seconds": 0.5,
+  "timeout_backoff_seconds": 0.5,
+  "max_query_window_seconds": 43200,
+  "general_subreddits": [
+    "soccer"
+  ],
+  "excluded_authors": [
+    "AutoModerator"
+  ],
+  "teams": {
+    "Arsenal": {
+      "subreddits": [
+        "Gunners"
+      ],
+      "aliases": [
+        "Arsenal",
+        "Gunners"
+      ]
+    },
+    "Aston Villa": {
+      "subreddits": [
+        "avfc"
+      ],
+      "aliases": [
+        "Aston Villa",
+        "AVFC"
+      ]
+    },
+    "Bournemouth": {
+      "subreddits": [
+        "AFCBournemouth"
+      ],
+      "aliases": [
+        "Bournemouth",
+        "AFC Bournemouth"
+      ]
+    },
+    "Brentford": {
+      "subreddits": [
+        "Brentford"
+      ],
+      "aliases": [
+        "Brentford"
+      ]
+    },
+    "Brighton": {
+      "subreddits": [
+        "BrightonHoveAlbion"
+      ],
+      "aliases": [
+        "Brighton",
+        "Brighton & Hove Albion",
+        "Brighton and Hove Albion"
+      ]
+    },
+    "Burnley": {
+      "subreddits": [
+        "Burnley"
+      ],
+      "aliases": [
+        "Burnley"
+      ]
+    },
+    "Chelsea": {
+      "subreddits": [
+        "chelseafc"
+      ],
+      "aliases": [
+        "Chelsea"
+      ]
+    },
+    "Crystal Palace": {
+      "subreddits": [
+        "crystalpalace"
+      ],
+      "aliases": [
+        "Crystal Palace",
+        "CPFC"
+      ]
+    },
+    "Everton": {
+      "subreddits": [
+        "Everton"
+      ],
+      "aliases": [
+        "Everton"
+      ]
+    },
+    "Fulham": {
+      "subreddits": [
+        "fulhamfc"
+      ],
+      "aliases": [
+        "Fulham"
+      ]
+    },
+    "Leeds": {
+      "subreddits": [
+        "LeedsUnited"
+      ],
+      "aliases": [
+        "Leeds",
+        "Leeds United",
+        "LUFC"
+      ]
+    },
+    "Liverpool": {
+      "subreddits": [
+        "LiverpoolFC"
+      ],
+      "aliases": [
+        "Liverpool",
+        "LFC"
+      ]
+    },
+    "Man City": {
+      "subreddits": [
+        "MCFC"
+      ],
+      "aliases": [
+        "Manchester City",
+        "Man City",
+        "MCFC"
+      ]
+    },
+    "Man United": {
+      "subreddits": [
+        "reddevils"
+      ],
+      "aliases": [
+        "Manchester United",
+        "Manchester Utd",
+        "Man United",
+        "Man Utd",
+        "MUFC",
+        "Red Devils"
+      ]
+    },
+    "Newcastle": {
+      "subreddits": [
+        "NUFC"
+      ],
+      "aliases": [
+        "Newcastle",
+        "Newcastle United",
+        "NUFC"
+      ]
+    },
+    "Nott'm Forest": {
+      "subreddits": [
+        "nffc"
+      ],
+      "aliases": [
+        "Nottingham Forest",
+        "Nott'm Forest",
+        "Nottm Forest",
+        "NFFC"
+      ]
+    },
+    "Sunderland": {
+      "subreddits": [
+        "safc"
+      ],
+      "aliases": [
+        "Sunderland",
+        "SAFC"
+      ]
+    },
+    "Tottenham": {
+      "subreddits": [
+        "coys"
+      ],
+      "aliases": [
+        "Tottenham",
+        "Tottenham Hotspur",
+        "Spurs"
+      ]
+    },
+    "West Ham": {
+      "subreddits": [
+        "Hammers"
+      ],
+      "aliases": [
+        "West Ham",
+        "West Ham United",
+        "WHUFC"
+      ]
+    },
+    "Wolves": {
+      "subreddits": [
+        "WWFC"
+      ],
+      "aliases": [
+        "Wolves",
+        "Wolverhampton",
+        "Wolverhampton Wanderers"
+      ]
+    }
+  }
+}

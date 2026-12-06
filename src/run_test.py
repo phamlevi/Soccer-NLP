@@ -1,8 +1,7 @@
 """FINAL TEST RUN. Run once, after every design choice is frozen.
 
 Usage:
-  python run_test.py selected_matches_with_coverage.csv reddit_comments.csv results_test/ \
-         [--nli-cache results/tier3_comment_scores.csv] [--force]
+   python src/run_test.py data/reddit_comments_match_data.csv data/reddit_comments.csv results_test/ --nli-cache results/tier3_comment_scores.csv [--force]
 
 Needs baseline.py, tier2.py, tier3.py in the same folder.
 Requires: pip install torch transformers vaderSentiment
@@ -221,9 +220,11 @@ def main(matches_csv, reddit_csv, outdir, nli_cache=None, force=False):
     for a, b in [("Tier 2", "Tier 1"), ("Tier 3", "Tier 1"), ("Tier 3", "Tier 2"), ("Tier 3", "Tier 1 + count")]:
         res["paired_bootstrap_log_loss"][f"{a} minus {b}"] = paired_bootstrap(
             losses[a], losses[b], CONFIG["bootstrap_resamples"], CONFIG["bootstrap_seed"])
-    res["provenance"] = {p: sha256_file(p) for p in
-                         [matches_csv, reddit_csv, "baseline.py", "tier2.py", "tier3.py", "run_test.py"]}
-
+    
+    here = os.path.dirname(os.path.abspath(__file__))
+    scripts = [os.path.join(here, f) for f in ["baseline.py", "tier2.py", "tier3.py", "run_test.py"]]
+    res["provenance"] = {os.path.basename(p): sha256_file(p) for p in [matches_csv, reddit_csv] + scripts}
+    
     with open(os.path.join(outdir, "test_metrics.json"), "w") as f:
         json.dump(res, f, indent=2, default=float)
     out = test[["MatchDate", "HomeTeam", "AwayTeam", "n_comments"]].copy()
@@ -255,3 +256,4 @@ if __name__ == "__main__":
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
     main(a.matches_csv, a.reddit_csv, a.outdir, a.nli_cache, a.force)
+
