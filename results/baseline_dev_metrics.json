@@ -1,0 +1,21 @@
+{
+  "n_train": 260,
+  "n_dev": 59,
+  "dev_accuracy": 0.4576271186440678,
+  "dev_macro_f1": 0.38306946227357014,
+  "dev_log_loss": 1.061496589831752,
+  "dev_recall": {
+    "H": 0.7619047619047619,
+    "D": 0.058823529411764705,
+    "A": 0.47619047619047616
+  },
+  "dev_predicted_counts": {
+    "H": 36,
+    "A": 20,
+    "D": 3
+  },
+  "majority_class_from_train": "H",
+  "dev_majority_accuracy": 0.3559322033898305,
+  "dev_log_loss_train_frequencies": 1.105991939877259,
+  "train_accuracy_NOT_heldout": 0.5346153846153846
+}

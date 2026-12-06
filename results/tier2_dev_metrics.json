@@ -1,0 +1,128 @@
+{
+  "cleaning_log": {
+    "reddit_rows_raw": 97189,
+    "after_match_join": 97189,
+    "after_pre_kickoff_window": 97189,
+    "after_empty_removed": 96910,
+    "after_threads_bots": 96471,
+    "after_dedupe": 95812,
+    "source_group_counts": {
+      "home_club": 47073,
+      "away_club": 44869,
+      "soccer": 3870
+    },
+    "relevance_reason_counts": {
+      "comment_under_qualifying_post": 94042,
+      "away_team_mentioned_in_home_club": 896,
+      "home_team_mentioned_in_away_club": 757,
+      "both_teams_mentioned": 117
+    },
+    "matches_total": 370,
+    "matches_with_text": 369
+  },
+  "n_train": 260,
+  "n_dev": 59,
+  "tier1": {
+    "features": [
+      "HomeElo",
+      "AwayElo",
+      "Form5Home",
+      "Form5Away",
+      "EloDiff",
+      "Form5Diff"
+    ],
+    "dev_accuracy": 0.4576271186440678,
+    "dev_macro_f1": 0.38306946227357014,
+    "dev_log_loss": 1.061496589831752,
+    "dev_recall": {
+      "H": 0.7619047619047619,
+      "D": 0.058823529411764705,
+      "A": 0.47619047619047616
+    },
+    "dev_predicted_counts": {
+      "H": 36,
+      "A": 20,
+      "D": 3
+    }
+  },
+  "tier1_plus_volume": {
+    "features": [
+      "HomeElo",
+      "AwayElo",
+      "Form5Home",
+      "Form5Away",
+      "EloDiff",
+      "Form5Diff",
+      "LogDocs"
+    ],
+    "dev_accuracy": 0.4576271186440678,
+    "dev_macro_f1": 0.3815973912915173,
+    "dev_log_loss": 1.0905099643299225,
+    "dev_recall": {
+      "H": 0.7619047619047619,
+      "D": 0.058823529411764705,
+      "A": 0.47619047619047616
+    },
+    "dev_predicted_counts": {
+      "H": 37,
+      "A": 20,
+      "D": 2
+    }
+  },
+  "tier1_plus_sentiment": {
+    "features": [
+      "HomeElo",
+      "AwayElo",
+      "Form5Home",
+      "Form5Away",
+      "EloDiff",
+      "Form5Diff",
+      "SentHome",
+      "SentAway",
+      "SentDiff",
+      "SentAll"
+    ],
+    "dev_accuracy": 0.4576271186440678,
+    "dev_macro_f1": 0.3900913900913901,
+    "dev_log_loss": 1.1022798994018597,
+    "dev_recall": {
+      "H": 0.7142857142857143,
+      "D": 0.058823529411764705,
+      "A": 0.5238095238095238
+    },
+    "dev_predicted_counts": {
+      "H": 33,
+      "A": 21,
+      "D": 5
+    }
+  },
+  "tier2_vader": {
+    "features": [
+      "HomeElo",
+      "AwayElo",
+      "Form5Home",
+      "Form5Away",
+      "EloDiff",
+      "Form5Diff",
+      "SentHome",
+      "SentAway",
+      "SentDiff",
+      "SentAll",
+      "LogDocs"
+    ],
+    "dev_accuracy": 0.4915254237288136,
+    "dev_macro_f1": 0.41739497399874753,
+    "dev_log_loss": 1.117224041202914,
+    "dev_recall": {
+      "H": 0.7142857142857143,
+      "D": 0.058823529411764705,
+      "A": 0.6190476190476191
+    },
+    "dev_predicted_counts": {
+      "H": 32,
+      "A": 23,
+      "D": 4
+    }
+  },
+  "dev_log_loss_train_frequencies": 1.105991939877259
+}
