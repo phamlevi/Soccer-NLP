@@ -1,9 +1,9 @@
-"""Predict one fixture with all three frozen tiers.
+r"""Predict one fixture with all three frozen tiers.
 
 Usage:
   python src\predict_match.py --home Arsenal --away Chelsea --models results_test/frozen_models.pkl --matches data\reddit_comments_match_data.csv --reddit data\reddit_comments.csv --nli-cache results/tier3_comment_scores.csv --teams teams.json
   
-  List the valid team names:  python src\predict_match.py --list-teams --teams teams.json
+  List the valid team names:  python src\predict_match.py --list-teams --teams data/teams.json
 
 Output:
   Input: home team Arsenal, away team Chelsea
