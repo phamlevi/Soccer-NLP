@@ -265,6 +265,11 @@ Install the dependencies:
 ```bash
 pip install pandas numpy scikit-learn nltk transformers torch
 ```
+OR
+```bash
+pip install -r requirements.txt
+```
+
 
 ### Run the Final Test Evaluation
 

@@ -1,0 +1,11 @@
+# Core data processing
+numpy
+pandas
+
+# Machine learning
+scikit-learn
+torch
+transformers
+
+# Sentiment analysis
+nltk
