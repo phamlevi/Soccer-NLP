@@ -5,11 +5,11 @@ Works on any number of files. Nothing is hard-coded to specific column names,
 model names or class labels; structure is detected from the data itself.
 
 Usage:
-    python print_results.py results/                       # every csv/tsv/json under a folder
-    python print_results.py "runs/*/metrics.json" dev.csv  # globs and files mix freely
-    python print_results.py results/ --summary             # + one combined table across all files
-    python print_results.py dev.csv --group-by m --sort log_loss
-    python print_results.py results/ --no-color --decimals 4
+    python src/print_result.py results/                       # every csv/tsv/json under a folder
+    python src/print_result.py "runs/*/metrics.json" dev.csv  # globs and files mix freely
+    python src/print_result.py results/ --summary             # + one combined table across all files
+    python src/print_result.py dev.csv --group-by m --sort log_loss
+    python src/print_result.py results/ --no-color --decimals 4
 
 CSV rules
     * non-numeric columns (e.g. model)  -> row labels

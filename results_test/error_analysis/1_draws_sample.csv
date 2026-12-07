@@ -1,0 +1,6 @@
+﻿match,actual,Tier 1_P_D,Tier 1_pred,Tier 2_P_D,Tier 2_pred,Tier 3_P_D,Tier 3_pred
+2026-05-10 Burnley v Aston Villa,D,0.167,A,0.132,A,0.183,A
+2026-05-09 Liverpool v Chelsea,D,0.268,H,0.273,H,0.319,H
+2026-05-02 Wolves v Sunderland,D,0.331,H,0.239,H,0.236,H
+2026-05-11 Tottenham v Leeds,D,0.334,H,0.407,D,0.458,D
+2026-04-20 Crystal Palace v West Ham,D,0.375,H,0.374,H,0.542,D

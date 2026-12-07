@@ -1,0 +1,19 @@
+﻿tag,match_id,source_group,vader,own_lean,p_H,p_D,p_A,p_N,text
+sarcasm,fixture_436e99ec6d10f0d31cb15a0d,home_club,0.0,0.001,0.023,0.089,0.022,0.866,You forgot the /s
+sarcasm,fixture_d13b8c371c74ad6e0e825e14,home_club,0.835,-0.008,0.034,0.18,0.042,0.744,I love that Bruno isn’t in the lineup!!!! 🙏🏼 Let’s let him 💯 percent fit.
+sarcasm,fixture_7ca3d70fe6396fe26e384104,home_club,0.382,-0.079,0.038,0.183,0.116,0.663,Spurs are safe. Sorry West Ham /s
+slang,fixture_98837eeed522e629f78119f9,home_club,0.878,-0.067,0.098,0.117,0.165,0.619,Obviously winning tonight greatly increases our chances to stay up. No one is disputing that I'm saying that 3% or 17% chance is meaningless because it lacks context. It doesnt matter how shit Chelsea are. We have one away win in over 30 years. And teams are going to try harder just to relegate us. You can't measure that in individual game win percentage
+slang,fixture_79d9c8d2a50560ca89f48648,soccer,0.258,,0.019,0.046,0.012,0.922,2 of <local_currency> for a bottle of water at or around an event isn't exactly crazy pricing tbh
+slang,fixture_4bc7c941c01107892d1a5363,away_club,-0.44,0.005,0.015,0.24,0.019,0.726,besides Arsenal every time he scores a banger for us to take the lead or equalise we thow it away :(
+banter,fixture_50ea71926a4a539f5e12e017,away_club,0.421,0.04,0.05,0.258,0.09,0.601,He's tied for our second leading scorer.... Let that soak for a second lol
+banter,fixture_c1deece44e2a7e189ee9b628,away_club,-0.7,-0.001,0.027,0.068,0.027,0.878,"holy shit no palmer and pedro, cucu’s barber was right all along lol, we’re so fucked 😂"
+banter,fixture_50ea71926a4a539f5e12e017,home_club,-0.381,-0.009,0.036,0.426,0.045,0.492,‘we only have to beat Burnley’ - how many people were saying ‘we have to beat Fulham’ or ‘we have to beat spurs’ the truth is we never fucking do it. We bottle this game and Burnley get a draw then our chances of UCL are most likely over. A lot of our games this season we’ve lost where people say we ‘have to beat them’ but we never take the opportunity to actually do it. We’re bottlers.
+club_colour,fixture_826fc464436f5b8ff5a8f16d,away_club,0.272,-0.019,0.23,0.177,0.211,0.382,Most important game of the season for the blue shite
+club_colour,fixture_302901d99c9ea848a39b141d,home_club,0.202,0.011,0.048,0.127,0.037,0.788,"Arteta put Rice in the back to cover for White, instead of simply playing Mosquera. Maybe Mosquera will open in UCL."
+club_colour,fixture_f6a17f567399784305b630f0,home_club,0.0,0.72,0.738,0.109,0.018,0.134,Up the Reds!
+emoji,fixture_50ea71926a4a539f5e12e017,away_club,-0.7,0.001,0.009,0.09,0.011,0.891,Injured in the 10th minute incoming 😭
+emoji,fixture_ed0018c19f67c574b5ac6909,away_club,0.0,-0.051,0.127,0.224,0.076,0.573,UTFT wait I mean COYI ⚒️⚒️
+emoji,fixture_79d9c8d2a50560ca89f48648,home_club,0.0,0.212,0.283,0.2,0.07,0.447,Cherki and O'Reilly 🤩🤩🤩 Come on City 🩵🩵🩵
+non_english,fixture_7ca3d70fe6396fe26e384104,away_club,0.0,0.028,0.05,0.152,0.078,0.72,Moritūrī tē salūtant!
+non_english,fixture_77cee37a92bc24dd15141168,home_club,-0.681,0.008,0.035,0.091,0.027,0.847,"pretty much do or die, to dare is to die"
+non_english,fixture_6f9a58342c83eab394e33d9f,home_club,-0.296,-0.027,0.039,0.183,0.067,0.711,No - Röhl
